@@ -1,0 +1,26 @@
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local secrets and runtime logs
+*.key
+.env
+.env.*
+audit_log.json
+*.log
+
+# Generated CinemaShield data
+CinemaShield/backend/uploads/
+CinemaShield/backend/shards/
+CinemaShield/backend/encrypted_shards/
+CinemaShield/frontend/temp/
+
+# AI Enmesh node storage
+AI-Enmesh/nodes/
+
+# Local Python environment
+.venv/
+__pycache__/
+*.py[cod]
+.env
